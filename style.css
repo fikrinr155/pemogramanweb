@@ -1,14 +1,15 @@
 /* 1. CSS Variabel */
 :root {
-    --primary-color: #008080;
-    --primary-dark: #005A5A;
-    --secondary-color: #1A252C;
-    --accent-color: #FF9800;
-    --bg-light: #F4F7F6;
-    --text-muted: #000000;
-    --border-color: #E0E0E0;
-    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
-    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --primary-color: #8B5A2B;        
+    --primary-dark: #472B0B;         
+    --secondary-color: #392003;      
+    --accent-color: #D97706;         
+    --bg-light: #FBF8F5;             
+    --white: #FFFFFF;
+    --text-muted: #5C4328;           
+    --border-color: #E5D5C3;        
+    --shadow-soft: 0 4px 12px rgba(71, 43, 11, 0.08);
+    --shadow-hover: 0 8px 24px rgba(71, 43, 11, 0.16);
     --transition-fast: all 0.3s ease;
 }
 
@@ -40,7 +41,7 @@ header {
     color: rgb(71, 43, 11);
     padding: 25px 0;
     text-align: center;
-    box-shadow: 0 3px 10px rgb(71, 43, 11);
+    box-shadow: 0 3px 10px rgba(71, 43, 11, 0.35);
 }
 
 header h1 {
@@ -70,7 +71,7 @@ nav a {
 
 nav a:hover,
 nav a.active {
-    background-color: rgba(255, 255, 255, 0.25);
+    background-color: rgba(71, 43, 11, 0.14);
     font-weight: bold;
 }
 
@@ -78,7 +79,6 @@ nav a.active {
 main {
     padding: 40px 0;
 }
-
 
 .section {
     margin-bottom: 50px;
@@ -108,7 +108,7 @@ main {
 
 /* 8. CARD */
 .card {
-    background-color: var(white);
+    background-color: var(--white);
     border-radius: 10px;
     box-shadow: var(--shadow-soft);
     overflow: hidden;
@@ -116,12 +116,12 @@ main {
     max-width: 340px;
     display: flex;
     flex-direction: column;
-    transform: var(--transition-fast);
+    transition: var(--transition-fast);
     border: 1px solid var(--border-color);
 }
 
 .card:hover {
-    transform: translateY(8px);
+    transform: translateY(-8px);
     box-shadow: var(--shadow-hover);
 }
 
@@ -155,7 +155,7 @@ main {
     padding-bottom: 56.25%;
     height: 0;
     overflow: hidden;
-    background-color: #000;
+    background-color: #241406;
 }
 
 .video-container iframe {
@@ -178,8 +178,8 @@ main {
     font-size: 0.75rem;
     font-weight: bold;
     text-transform: uppercase;
-    background-color: #E0F2f1;
-    color: var(--primary-color);
+    background-color: #F6E6D5;
+    color: var(--primary-dark);
     border-radius: 20px;
     margin-bottom: 12px;
 }
@@ -202,7 +202,7 @@ main {
     font-size: 0.9rem;
     padding: 7px 0;
     border-bottom: 1px dashed var(--border-color);
-    color: #444;
+    color: #4A3520;
 }
 
 .card-features li::before {
@@ -214,7 +214,7 @@ main {
 .btn-primary {
     display: inline-block;
     background-color: var(--primary-color);
-    color: white;
+    color: var(--white);
     padding: 10px 20px;
     text-decoration: none;
     border-radius: 6px;
@@ -235,17 +235,17 @@ main {
 }
 
 .pricing-card.featured:hover {
-    transform: scale(1.1) translateY(-8px);
+    transform: scale(1.06) translateY(-8px);
 }
 
 .badge-featured {
     background-color: var(--accent-color);
-    color: white;
+    color: var(--white);
 }
 
 footer {
     background-color: var(--secondary-color);
-    color: white;
+    color: #FBF8F5;
     text-align: center;
     padding: 20px 0;
     margin-bottom: 40px;
@@ -276,12 +276,12 @@ footer {
     border-radius: 8px;
     padding: 20px;
     margin-bottom: 25px;
-    background-color: #fafafa;
+    background-color: var(--bg-light);
 }
 
 .form-fieldset legend {
     font-weight: bold;
-    color: var(--primary-color);
+    color: var(--primary-dark);
     padding: 0 10px;
     font-size: 1.05rem;
 }
@@ -300,7 +300,7 @@ footer {
 }
 
 .required {
-    color: #e53935;
+    color: #B45309;
     font-weight: bold;
 }
 
@@ -328,7 +328,7 @@ footer {
 .form-group textarea:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(0, 128, 128, 0.15);
+    box-shadow: 0 0 0 3px rgba(139, 90, 43, 0.2);
 }
 
 /* Penataan Radio Button & Checkbox */
@@ -357,6 +357,7 @@ footer {
 .checkbox-item input {
     margin-right: 6px;
     cursor: pointer;
+    accent-color: var(--primary-color);
 }
 
 /* Tombol Aksi (Kirim & Reset) */
@@ -367,9 +368,9 @@ footer {
 }
 
 .btn-secondary {
-    background-color: #e0e0e0;
-    color: #333333;
-    border: none;
+    background-color: #EFE4D6;
+    color: var(--secondary-color);
+    border: 1px solid var(--border-color);
     padding: 10px 20px;
     border-radius: 6px;
     cursor: pointer;
@@ -379,13 +380,13 @@ footer {
 }
 
 .btn-secondary:hover {
-    background-color: #d0d0d0;
+    background-color: #E2D1BC;
 }
 
 /* 3. KOLOM KANAN: KARTU INFORMASI STUDIO & PETA */
 .contact-info-card {
     flex: 1 1 320px;
-    background-color: var(--white);
+    background-color: var(--primary-dark);
     color: var(--white);
     padding: 30px;
     border-radius: 10px;
@@ -395,7 +396,7 @@ footer {
 .contact-info-card h3 {
     font-size: 1.35rem;
     margin-bottom: 12px;
-    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    border-bottom: 2px solid rgba(255, 200, 142, 0.55);
     padding-bottom: 8px;
 }
 
@@ -414,6 +415,7 @@ footer {
     display: block;
     font-size: 0.95rem;
     margin-bottom: 4px;
+    color: rgb(255, 200, 142);
 }
 
 .info-item p {
@@ -428,9 +430,8 @@ footer {
     border-radius: 8px;
     overflow: hidden;
     margin-top: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
     line-height: 0;
-    /* Menghilangkan gap bawah iframe */
 }
 
 /* Penataan Input Dinamis pada Halaman Kontak */
@@ -447,13 +448,14 @@ footer {
     border: 1px solid var(--border-color);
     border-radius: 6px;
     font-size: 0.95rem;
+    color: var(--secondary-color);
 }
 
-/*Tombol Tambah Link*/
+/* Tombol Tambah Link */
 .btn-tambah {
-    background-color: #e8f5e9;
-    color: #2e7d32;
-    border: 1px dashed #2e7d32;
+    background-color: #F6E6D5;
+    color: var(--primary-dark);
+    border: 1px dashed var(--primary-color);
     padding: 8px 16px;
     border-radius: 6px;
     cursor: pointer;
@@ -463,14 +465,14 @@ footer {
 }
 
 .btn-tambah:hover {
-    background-color: #c8e6c9;
+    background-color: #EAD2B7;
 }
 
-/*Tombol Hapus Baris*/
+/* Tombol Hapus Baris */
 .btn-hapus {
-    background-color: #ffebee;
-    color: #c62828;
-    border: 1px solid #ef9a9a;
+    background-color: #FDECEA;
+    color: #991B1B;
+    border: 1px solid #F2B8B5;
     padding: 8px 14px;
     border-radius: 6px;
     cursor: pointer;
@@ -479,5 +481,5 @@ footer {
 }
 
 .btn-hapus:hover {
-    background-color: #ffcdde;
+    background-color: #FAD2CF;
 }

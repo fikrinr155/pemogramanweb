@@ -34,7 +34,7 @@ function hitungEstimasi () {
 
     // Tampilkan hasil ke DOM dengan format Rupiah
     hasilText.innerText = "Rp " + total.toLocaleString("id-ID");
-    hasilText.style.color = "#008080"; //Aksen warna Teal Poliban
+    hasilText.style.color = "#472B0B"; //Aksen warna Teal Poliban
 }
 
 /* B. LOGIKA UNTUK HALAMAN KONTAK (kontak.html) - DYNAMIC FORM INPUT */
